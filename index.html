@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لفهد ❤️</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  overflow:hidden;
+  background:linear-gradient(to right,#ff4e8a,#ff99ac);
+  text-align:center;
+  font-family:Arial;
+  color:white;
+}
+h1{
+  margin-top:120px;
+  font-size:70px;
+  animation:move 2s infinite alternate;
+}
+@keyframes move{
+  from{transform:translateY(0px);}
+  to{transform:translateY(-30px);}
+}
+p{
+  font-size:24px;
+  width:80%;
+  margin:auto;
+  line-height:1.8;
+}
+.heart{
+  position:absolute;
+  bottom:-20px;
+  font-size:20px;
+  animation:rise 6s linear infinite;
+}
+@keyframes rise{
+  0%{transform:translateY(0);opacity:0;}
+  10%{opacity:1;}
+  100%{transform:translateY(-100vh);opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<h1>فهد ❤️</h1>
+
+<p>
+ما كنت أعرف إن في أحد يقدر يغيّر يومي بكلمة…  
+ولا يهدّيني بابتسامة…  
+ولا يصير راحتي من كل شي 💕  
+<br><br>
+وجودك بحياتي نعمة أحمد الله عليها كل يوم…  
+وأحبك أكثر مما أقدر أشرحه بالكلام 🤍
+</p>
+
+<script>
+function createHeart(){
+  const heart=document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML="❤️";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize=Math.random()*30+15+"px";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),6000);
+}
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
